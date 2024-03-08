@@ -1,0 +1,2 @@
+# Informe Practica 2
+He assolit tots els apartats donant-me millor enteniment respecte el trespàs de dades entre varis arxius .js i el tractament de variables. Potser hauria de repassar tema JSON que no m'ha quedat del tot clar si ho hagués de fer des de 0. Malhauradament l'apartat relacionat amb mostrar les cartes 1 segon abans de la partida no l'he assolit perque no he vist com s'hauria de fer.
