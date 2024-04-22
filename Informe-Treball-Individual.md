@@ -6,4 +6,4 @@
 
 ## III. Descripció de les parts més rellevants de la implementació
 
-## IV. Conclusións i problemes trobats
+## IV. Conclusions i problemes trobats
